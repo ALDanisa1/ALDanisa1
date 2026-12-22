@@ -5,18 +5,21 @@
 **Technical Business Analyst · Full-Stack Developer**  
 Cape Town, South Africa · [LinkedIn](https://www.linkedin.com/in/aneledanisa/)
 
-I like the handoff between a process diagram and working software. I can map a workflow, turn it into requirements an engineer can build from, and write the interface and API myself.
+I turn business workflows into working software, then help test, harden, release and support it. I can move from a BPMN workshop to a React screen, an integration test, or a release check without losing sight of what users need.
 
-### Two ways I can help
+### What I do across delivery
 
-| Technical business analysis | Full-stack development |
+| Area | How I contribute |
 | :--- | :--- |
-| Map current and future workflows in BPMN. Make ownership, exceptions and handoffs explicit. | Build React interfaces and Node.js APIs, connect data and document sources, and test the result. |
-| Turn what users need into requirements, integration specifications and acceptance criteria. | Work with SQL, Azure Functions, Microsoft Graph and SharePoint. |
+| **Technical business analysis** | Map current and future workflows in BPMN and ARIS. Document roles, exceptions, requirements, integration points and acceptance criteria. |
+| **Full-stack engineering** | Build React interfaces and Node.js/Express APIs. Work with SQL and connect document workflows to Microsoft Graph and SharePoint. |
+| **Azure and AI delivery** | Work with Azure Functions, Azure SQL and AI-assisted document workflows. Check generated output against the review screen and export. |
+| **Defensive application security** | Review HTTPS redirects, TLS configuration and HTTP security headers. Verify application-side fixes and separate them from hosting-provider responsibilities. |
+| **Release engineering and reliability** | Coordinate scripted frontend and backend releases, preserve teammate changes, run targeted regression checks, and verify what was published. Recover and validate saved artefacts when needed. |
 
 ### Explore my work
 
-These short case studies open in GitHub without a sign-in. They show what I did and include a diagram. **The source code for the case studies is private.**
+These case studies describe my contribution and include explanatory diagrams. Project code and internal documents aren’t published here.
 
 | Project | What you’ll see |
 | :--- | :--- |
@@ -26,10 +29,17 @@ These short case studies open in GitHub without a sign-in. They show what I did 
 
 #### More from my work
 
+- **[Web hardening and release validation](https://github.com/ALDanisa1/ALDanisa1/blob/main/work/web-hardening-and-release.md)** — verifying security controls and publishing scoped changes without clobbering a teammate’s work.
+
 - **[Process model recovery](https://github.com/ALDanisa1/ALDanisa1/blob/main/work/process-model-recovery.md)** — restoring the right BPMN version and verifying related records stayed untouched.
 - **[Secure development and AI governance](https://github.com/ALDanisa1/ALDanisa1/blob/main/work/software-assurance.md)** — preparing two draft documents for internal review ahead of an enterprise assurance discussion.
 - **[Digital signage capstone](https://github.com/ALDanisa1/ALDanisa1/blob/main/work/digital-signage.md)** — a React team project for two audiences: campus content managers and viewers.
 
 **Earlier public code:** [Display System](https://github.com/ALDanisa1/display_system) (React employee records UI) · [ImageFilter](https://github.com/ALDanisa1/ImageFilter) (serial and parallel Java filters).
 
-BSc Computer Science and Business Computing, University of Cape Town · Microsoft Certified: Azure AI Fundamentals (AI-900).
+### Education and certification
+
+- **BSc Computer Science and Business Computing**, University of Cape Town
+- **Microsoft Certified: Azure AI Fundamentals (AI-900)**
+
+Separately, my exposure includes Azure AI Foundry, Prompt Flow and Copilot Studio. My hands-on delivery examples are linked above.
