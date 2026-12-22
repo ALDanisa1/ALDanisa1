@@ -13,7 +13,8 @@ I turn business workflows into working software, then help test, harden, release
 | :--- | :--- |
 | **Technical business analysis** | Map current and future workflows in BPMN and ARIS. Document roles, exceptions, requirements, integration points and acceptance criteria. |
 | **Full-stack engineering** | Build React interfaces and Node.js/Express APIs. Work with SQL and connect document workflows to Microsoft Graph and SharePoint. |
-| **Azure and AI delivery** | Work with Azure Functions, Azure SQL and AI-assisted document workflows. Check generated output against the review screen and export. |
+| **Azure and AI engineering** | Use Azure AI Foundry Prompt Flow to develop and refine prompts for enterprise workflows. Work with Azure Functions and Azure SQL, and verify generated output against the review screen and export. |
+| **Microsoft 365 and Marketplace** | Integrate SharePoint document workflows through Microsoft Graph. Work with Entra ID sign-in and help configure a draft SaaS offer and preview audience in Microsoft Partner Center. |
 | **Defensive application security** | Review HTTPS redirects, TLS configuration and HTTP security headers. Verify application-side fixes and separate them from hosting-provider responsibilities. |
 | **Release engineering and reliability** | Coordinate scripted frontend and backend releases, preserve teammate changes, run targeted regression checks, and verify what was published. Recover and validate saved artefacts when needed. |
 
@@ -29,6 +30,8 @@ These case studies describe my contribution and include explanatory diagrams. Pr
 
 #### More from my work
 
+- **[Microsoft 365 integration and Marketplace preview](https://github.com/ALDanisa1/ALDanisa1/blob/main/work/microsoft-365-marketplace.md)** — Microsoft Graph and SharePoint integration, plus draft SaaS offer configuration and preview audience setup.
+
 - **[Web hardening and release validation](https://github.com/ALDanisa1/ALDanisa1/blob/main/work/web-hardening-and-release.md)** — verifying security controls and publishing scoped changes without clobbering a teammate’s work.
 
 - **[Process model recovery](https://github.com/ALDanisa1/ALDanisa1/blob/main/work/process-model-recovery.md)** — restoring the right BPMN version and verifying related records stayed untouched.
@@ -42,4 +45,4 @@ These case studies describe my contribution and include explanatory diagrams. Pr
 - **BSc Computer Science and Business Computing**, University of Cape Town
 - **Microsoft Certified: Azure AI Fundamentals (AI-900)**
 
-Separately, my exposure includes Azure AI Foundry, Prompt Flow and Copilot Studio. My hands-on delivery examples are linked above.
+**Professional development:** AI-agent development training and exposure to Copilot Studio. This is separate from my Microsoft certification and from the hands-on Prompt Flow work above.
