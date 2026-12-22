@@ -14,17 +14,16 @@ I like the handoff between a process diagram and working software. I can map a w
 | Map current and future workflows in BPMN. Make ownership, exceptions and handoffs explicit. | Build React interfaces and Node.js APIs, connect data and document sources, and test the result. |
 | Turn what users need into requirements, integration specifications and acceptance criteria. | Work with SQL, Azure Functions, Microsoft Graph and SharePoint. |
 
-### Work that shows both sides
+### Explore my work
 
-**An approval workflow is more than a happy path.** When I model one, I look for returned requests, missing information and handoffs between teams. Those become explicit branches in the map and scenarios the team can test.
+These short case studies open in GitHub without a sign-in. They show what I did and include a diagram. **The source code for these three projects is private.**
 
-**A short table doesn’t always mean lost data.** While fixing AI response handling in an Azure Function App, I compared a review screen with its export. The export showed that a display limit was a separate issue from generation.
+| Project | What you’ll see |
+| :--- | :--- |
+| **[Talking Menu](https://github.com/ALDanisa1/ALDanisa1/blob/main/work/talking-menu.md)** | Two paths through a menu prototype: search for a dish or explore with optional guidance. |
+| **[AI-assisted process modelling](https://github.com/ALDanisa1/ALDanisa1/blob/main/work/process-modelling.md)** | How I brought analyst review into a document-to-process workflow and checked what was generated. |
+| **[EV fleet simulator](https://github.com/ALDanisa1/ALDanisa1/blob/main/work/ev-fleet-simulator.md)** | How I worked on a web prototype that connected users to an existing research simulator. |
 
-**A simulator needs an interface people can use.** I worked on a React web prototype for an existing EV fleet simulator, connecting the scenario and results workflow to the simulator through APIs.
-
-### Explore the code
-
-- **[Display System](https://github.com/ALDanisa1/display_system)** — React interface for viewing and maintaining employee records.
-- **[ImageFilter](https://github.com/ALDanisa1/ImageFilter)** — serial and parallel Java image filters, including mean and median filters.
+**Earlier public code:** [Display System](https://github.com/ALDanisa1/display_system) (React employee records UI) · [ImageFilter](https://github.com/ALDanisa1/ImageFilter) (serial and parallel Java filters).
 
 BSc Computer Science and Business Computing, University of Cape Town · Microsoft Certified: Azure AI Fundamentals (AI-900).
