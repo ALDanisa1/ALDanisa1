@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 410" width="900" height="410" role="img" aria-labelledby="title desc">
+<title id="title">Talking Menu — featured project</title><desc id="desc">Illustrative fictional menu screen showing two choices: search for a dish or browse suggestions. Select the image to read the case study.</desc>
+<defs><linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff5df"/><stop offset="1" stop-color="#f6e3ba"/></linearGradient><linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#153e37"/><stop offset="1" stop-color="#092b25"/></linearGradient><pattern id="grain" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".7" fill="#ae7449" opacity=".28"/></pattern></defs>
+<g font-family="system-ui,sans-serif">
+<rect x="1" y="1" width="898" height="408" rx="21" fill="url(#paper)" stroke="#d7b981" stroke-width="2"/>
+<rect x="17" y="16" width="866" height="378" rx="15" fill="url(#grain)" opacity=".4"/>
+<text x="43" y="64" font-size="15" font-weight="750" letter-spacing="3.5" fill="#3c6255">FEATURED PROJECT / 01</text>
+<text x="42" y="128" font-size="56" letter-spacing="-2" font-weight="800" fill="#143c33">Talking</text>
+<text x="42" y="188" font-size="56" letter-spacing="-2" font-weight="800" fill="#143c33">Menu.</text>
+<path d="M44 212h53" stroke="#aa542d" stroke-width="4" stroke-linecap="round"/>
+<text x="44" y="248" font-size="22" font-weight="650" fill="#143c33">Know what you want? Search.</text>
+<text x="44" y="280" font-size="22" fill="#365a4c">Still deciding? Browse.</text>
+<rect x="43" y="318" width="214" height="44" rx="22" fill="#143c33"/>
+<text x="63" y="346" font-size="16" font-weight="700" fill="#fff7e6">Open the case study  ↗</text>
+<rect x="432" y="37" width="417" height="336" rx="25" fill="#bf9b66" opacity=".28"/>
+<rect x="418" y="28" width="423" height="335" rx="24" fill="url(#leaf)"/>
+<text x="444" y="64" font-size="15" font-weight="750" letter-spacing="2" fill="#e9bc81">FICTIONAL MENU PREVIEW</text>
+<text x="444" y="107" font-size="32" font-weight="750" fill="#fff8e8">Find your next bite.</text>
+<rect x="444" y="127" width="367" height="45" rx="13" fill="#fef7e9"/>
+<circle cx="470" cy="149" r="7" fill="none" stroke="#456958" stroke-width="2"/><path d="m475 154 5 5" stroke="#456958" stroke-width="2" stroke-linecap="round"/>
+<text x="490" y="156" font-size="16" fill="#365a4c">Search dishes</text>
+<text x="445" y="205" font-size="15" font-weight="750" letter-spacing="1.2" fill="#b7d8c3">OR BROWSE FOR IDEAS</text>
+<rect x="444" y="220" width="176" height="109" rx="13" fill="#f7ddb3"/>
+<rect x="632" y="220" width="179" height="109" rx="13" fill="#d5e5c7"/>
+<path d="M477 246h34m-29 7c2 9 9 14 12 14s10-5 12-14" fill="none" stroke="#76542f" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M668 267c-10-2-11-12-4-18 7-6 14-4 14-4s2 8-3 15c-5 6-12 9-15 10" fill="none" stroke="#43623a" stroke-width="2.5" stroke-linecap="round"/>
+<text x="461" y="305" font-size="17" font-weight="700" fill="#513319">Warm bowls</text>
+<text x="649" y="305" font-size="17" font-weight="700" fill="#244b39">Plant-based</text>
+</g></svg>
