@@ -5,44 +5,29 @@
 **Technical Business Analyst · Full-Stack Developer**  
 Cape Town, South Africa · [LinkedIn](https://www.linkedin.com/in/aneledanisa/)
 
-I turn business workflows into working software, then help test, harden, release and support it. I can move from a BPMN workshop to a React screen, an integration test, or a release check without losing sight of what users need.
-
-### What I do across delivery
-
-| Area | How I contribute |
-| :--- | :--- |
-| **Technical business analysis** | Map current and future workflows in BPMN and ARIS. Document roles, exceptions, requirements, integration points and acceptance criteria. |
-| **Full-stack engineering** | Build React interfaces and Node.js/Express APIs. Work with SQL and connect document workflows to Microsoft Graph and SharePoint. |
-| **Azure and AI engineering** | Use Azure AI Foundry Prompt Flow to develop and refine prompts for enterprise workflows. Work with Azure Functions and Azure SQL, and verify generated output against the review screen and export. |
-| **Microsoft 365 and Marketplace** | Integrate SharePoint document workflows through Microsoft Graph. Work with Entra ID sign-in and help configure a draft SaaS offer and preview audience in Microsoft Partner Center. |
-| **Defensive application security** | Review HTTPS redirects, TLS configuration and HTTP security headers. Verify application-side fixes and separate them from hosting-provider responsibilities. |
-| **Release engineering and reliability** | Coordinate scripted frontend and backend releases, preserve teammate changes, run targeted regression checks, and verify what was published. Recover and validate saved artefacts when needed. |
+I turn business workflows into working software, then help make sure it’s ready to use. I can map where a process breaks down, build the interface and API, and check that what gets released still does what users need.
 
 ### Explore my work
 
-These case studies describe my contribution and include explanatory diagrams. Project code and internal documents aren’t published here.
+**Map a process people can actually use.** I model handoffs, exceptions and decisions in BPMN, then translate them into requirements and tests. In [AI-assisted process modelling](https://github.com/ALDanisa1/ALDanisa1/blob/main/work/process-modelling.md), that meant giving analysts a chance to check and correct proposed steps before saving a model.
 
-| Project | What you’ll see |
-| :--- | :--- |
-| **[Talking Menu](https://github.com/ALDanisa1/ALDanisa1/blob/main/work/talking-menu.md)** | Two paths through a menu prototype: search for a dish or explore with optional guidance. |
-| **[AI-assisted process modelling](https://github.com/ALDanisa1/ALDanisa1/blob/main/work/process-modelling.md)** | How I brought analyst review into a document-to-process workflow and checked what was generated. |
-| **[EV fleet simulator](https://github.com/ALDanisa1/ALDanisa1/blob/main/work/ev-fleet-simulator.md)** | How I worked on a web prototype that connected users to an existing research simulator. |
+**Build the interface and connect what’s behind it.** I work with React, Node.js and APIs, including Microsoft Graph and SharePoint. On the [EV fleet simulator](https://github.com/ALDanisa1/ALDanisa1/blob/main/work/ev-fleet-simulator.md), I worked on the web prototype that let users configure scenarios and explore results from an existing engine. I’ve also used Azure Prompt Flow to develop and refine prompts in enterprise workflows.
 
-#### More from my work
+**Make changes you can verify.** My [web hardening and release work](https://github.com/ALDanisa1/ALDanisa1/blob/main/work/web-hardening-and-release.md) includes checking HTTPS and security headers, running targeted regression tests, and verifying published revisions without overwriting a teammate’s changes.
 
-- **[Microsoft 365 integration and Marketplace preview](https://github.com/ALDanisa1/ALDanisa1/blob/main/work/microsoft-365-marketplace.md)** — Microsoft Graph and SharePoint integration, plus draft SaaS offer configuration and preview audience setup.
+**Personal prototype:** [Talking Menu](https://github.com/ALDanisa1/ALDanisa1/blob/main/work/talking-menu.md) shows two paths through a digital menu: direct search for diners who know what they want, and optional guidance for those who don’t.
 
-- **[Web hardening and release validation](https://github.com/ALDanisa1/ALDanisa1/blob/main/work/web-hardening-and-release.md)** — verifying security controls and publishing scoped changes without clobbering a teammate’s work.
+<details>
+<summary><strong>More case studies and public code</strong></summary>
 
-- **[Process model recovery](https://github.com/ALDanisa1/ALDanisa1/blob/main/work/process-model-recovery.md)** — restoring the right BPMN version and verifying related records stayed untouched.
-- **[Secure development and AI governance](https://github.com/ALDanisa1/ALDanisa1/blob/main/work/software-assurance.md)** — preparing two draft documents for internal review ahead of an enterprise assurance discussion.
-- **[Digital signage capstone](https://github.com/ALDanisa1/ALDanisa1/blob/main/work/digital-signage.md)** — a React team project for two audiences: campus content managers and viewers.
+- [Microsoft 365 integration and Marketplace preview](https://github.com/ALDanisa1/ALDanisa1/blob/main/work/microsoft-365-marketplace.md) — Graph and SharePoint workflows, and preparation of a draft SaaS offer.
+- [Process model recovery](https://github.com/ALDanisa1/ALDanisa1/blob/main/work/process-model-recovery.md) — verify a restored model without changing related records.
+- [Secure development and AI governance](https://github.com/ALDanisa1/ALDanisa1/blob/main/work/software-assurance.md) — prepare guidance for internal review.
+- [Digital signage capstone](https://github.com/ALDanisa1/ALDanisa1/blob/main/work/digital-signage.md) — React team project for campus content managers and viewers.
+- Earlier public code: [Display System](https://github.com/ALDanisa1/display_system) and [ImageFilter](https://github.com/ALDanisa1/ImageFilter).
 
-**Earlier public code:** [Display System](https://github.com/ALDanisa1/display_system) (React employee records UI) · [ImageFilter](https://github.com/ALDanisa1/ImageFilter) (serial and parallel Java filters).
+</details>
 
-### Education and certification
+The case studies are public and include explanatory diagrams. The underlying project code and internal materials are not published here.
 
-- **BSc Computer Science and Business Computing**, University of Cape Town
-- **Microsoft Certified: Azure AI Fundamentals (AI-900)**
-
-**Professional development:** AI-agent development training and exposure to Copilot Studio. This is separate from my Microsoft certification and from the hands-on Prompt Flow work above.
+**Education and certification:** BSc Computer Science and Business Computing, University of Cape Town · Microsoft Certified: Azure AI Fundamentals (AI-900). AI-agent development training is separate from that certification.
